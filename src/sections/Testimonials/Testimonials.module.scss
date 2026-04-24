@@ -1,0 +1,148 @@
+.section {
+  padding-block: 8.75rem;
+  background: var(--color-surface);
+}
+
+.inner {
+  display: grid;
+  justify-items: center;
+  gap: 3.75rem;
+}
+
+.titleWrap {
+  position: relative;
+}
+
+.inner h2 {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-size: clamp(3rem, 5vw, 4.375rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-ink);
+  text-align: center;
+}
+
+.brush {
+  position: absolute;
+  right: 1.25rem;
+  bottom: 0.4rem;
+  z-index: 0;
+  width: 21rem;
+  pointer-events: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  width: 100%;
+}
+
+.card,
+.cardBlue {
+  display: grid;
+  align-content: space-between;
+  gap: 3.75rem;
+  min-height: 31.125rem;
+  padding: 3.75rem 1.5rem;
+  border-radius: 0.625rem;
+}
+
+.card {
+  background: #ffffff;
+  color: var(--color-ink);
+  box-shadow: 0.9375rem 0.625rem 3.125rem rgba(0, 0, 0, 0.1);
+}
+
+.cardBlue {
+  background: var(--color-accent);
+  color: #ffffff;
+}
+
+.quoteBlock {
+  display: grid;
+  gap: 2rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid currentColor;
+}
+
+.quoteMark {
+  width: 5.375rem;
+  height: auto;
+}
+
+.quote {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.6667;
+  letter-spacing: -0.02em;
+}
+
+.person {
+  display: grid;
+  grid-template-columns: 5.9375rem 1fr;
+  align-items: end;
+  gap: 2.625rem;
+}
+
+.avatar {
+  width: 5.9375rem;
+  height: 5.9375rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.person h3 {
+  margin: 0 0 0.9375rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: inherit;
+}
+
+.person p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: inherit;
+}
+
+.cardBlue h3 {
+  color: var(--color-primary);
+}
+
+.slider {
+  width: 3.75rem;
+  height: 0.75rem;
+}
+
+@media (max-width: 1180px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card,
+  .cardBlue {
+    max-width: 43.5rem;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding-block: 6.25rem;
+  }
+
+  .brush {
+    width: 13rem;
+  }
+
+  .person {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    justify-items: start;
+  }
+}

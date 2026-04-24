@@ -1,0 +1,91 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  padding-block: 8.75rem;
+  color: #ffffff;
+  background: var(--color-primary);
+}
+
+.section::before {
+  position: absolute;
+  inset: 0;
+  background: url("/figma/apps-background.png") center / cover no-repeat;
+  content: "";
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 36.375rem minmax(0, 1fr);
+  align-items: center;
+  gap: 6.25rem;
+}
+
+.network {
+  width: 36.375rem;
+  height: auto;
+}
+
+.copy {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.copy h2 {
+  margin: 0;
+  font-size: clamp(3rem, 5vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.copy p {
+  max-width: 47rem;
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.6667;
+  letter-spacing: -0.02em;
+}
+
+.button {
+  width: fit-content;
+}
+
+@media (max-width: 1180px) {
+  .inner {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 3.5rem;
+  }
+
+  .copy {
+    justify-items: center;
+    text-align: center;
+  }
+
+  .network {
+    width: 100%;
+    max-width: 36.375rem;
+  }
+
+  .copy h2 {
+    font-size: 3.375rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding-block: 6.25rem;
+  }
+
+  .copy h2 {
+    font-size: 2.25rem;
+  }
+
+  .network {
+    max-width: 18rem;
+  }
+}

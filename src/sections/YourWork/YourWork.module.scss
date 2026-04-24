@@ -1,0 +1,70 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  padding-block: 8.75rem;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at -4% 28%, rgba(79, 156, 249, 0.18), transparent 21rem),
+    var(--color-primary);
+}
+
+.inner {
+  display: grid;
+  justify-items: center;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.titleWrap {
+  position: relative;
+  width: 100%;
+  max-width: 66.5rem;
+}
+
+.inner h2 {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-size: clamp(3rem, 5vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.brush {
+  position: absolute;
+  right: 4rem;
+  bottom: 0.5rem;
+  z-index: 0;
+  width: 13.75rem;
+  pointer-events: none;
+}
+
+.inner p {
+  max-width: 66.5rem;
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.6667;
+  letter-spacing: -0.02em;
+}
+
+.button {
+  margin-top: 1.25rem;
+  --button-px: 2.5rem;
+  --button-py: 1.25rem;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding-block: 6.25rem;
+  }
+
+  .inner h2 {
+    font-size: 2.25rem;
+  }
+
+  .brush {
+    right: 0;
+    width: 7rem;
+  }
+}

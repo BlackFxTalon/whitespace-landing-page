@@ -1,0 +1,17 @@
+
+> whitespace-landing-page@0.1.0 dev
+> next dev --hostname 127.0.0.1 --port 3001
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://127.0.0.1:3001
+- Network:       http://127.0.0.1:3001
+✓ Ready in 524ms
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:3000
+- PID:          7776
+- Dir:          D:\projects\random-projects\whitespace-landing-page
+- Log:          .next\dev\logs\next-development.log
+
+Run taskkill /PID 7776 /F to stop it.
+[?25h

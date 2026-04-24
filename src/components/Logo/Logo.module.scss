@@ -1,0 +1,28 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  color: #ffffff;
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.mark {
+  width: 2.3125rem;
+  height: 1.8125rem;
+  object-fit: contain;
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1.22775rem;
+    gap: 0.4375rem;
+  }
+
+  .mark {
+    width: 1.622375rem;
+    height: 1.271625rem;
+  }
+}

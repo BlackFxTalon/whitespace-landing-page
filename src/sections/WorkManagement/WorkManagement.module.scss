@@ -1,0 +1,172 @@
+.section {
+  overflow: hidden;
+  padding-block: 8.75rem;
+  background: var(--color-surface);
+}
+
+.stack {
+  display: grid;
+  gap: 6.25rem;
+}
+
+.row {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 44.9375rem;
+  align-items: center;
+  gap: 3.75rem;
+}
+
+.row:first-child::before {
+  position: absolute;
+  top: -1rem;
+  left: -38rem;
+  width: 40.1875rem;
+  height: 28.875rem;
+  background: url("/figma/work-management-background.png") center / contain no-repeat;
+  content: "";
+  pointer-events: none;
+}
+
+.reversed {
+  grid-template-columns: 44.625rem minmax(0, 1fr);
+  gap: 10rem;
+}
+
+.copy {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.titleWrap {
+  position: relative;
+}
+
+.copy h2 {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-size: clamp(3rem, 5vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+
+.brush {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.projectBrush {
+  right: 9.75rem;
+  bottom: 0.55rem;
+  width: 19.625rem;
+}
+
+.togetherBrush {
+  right: 0.75rem;
+  bottom: 0.85rem;
+  width: 13.6875rem;
+}
+
+.copy p {
+  max-width: 41.875rem;
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.6667;
+  letter-spacing: -0.02em;
+  color: var(--color-ink);
+}
+
+.button {
+  width: fit-content;
+}
+
+.panel {
+  width: 44.9375rem;
+  height: 28rem;
+  background: var(--color-primary-100);
+}
+
+.orbit {
+  width: 36.4375rem;
+  height: auto;
+}
+
+@media (max-width: 1180px) {
+  .row,
+  .reversed {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 3.5rem;
+  }
+
+  .reversed {
+    gap: 3rem;
+  }
+
+  .reversed .copy {
+    order: 1;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .reversed .orbit {
+    order: 2;
+  }
+
+  .copy {
+    justify-items: center;
+    text-align: center;
+  }
+
+  .panel,
+  .orbit {
+    width: 100%;
+    max-width: 44.9375rem;
+  }
+
+  .panel {
+    width: min(100%, 35.0625rem);
+    height: min(21.8125rem, 56vw);
+  }
+
+  .copy h2 {
+    font-size: 3.375rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding-block: 6.25rem;
+  }
+
+  .stack {
+    gap: 5rem;
+  }
+
+  .copy h2 {
+    font-size: 2.25rem;
+  }
+
+  .projectBrush {
+    right: 1.875rem;
+    width: 8.5rem;
+  }
+
+  .togetherBrush {
+    right: 0;
+    width: 7rem;
+  }
+
+  .panel {
+    width: min(100%, 17.875rem);
+    height: min(11.0625rem, 62vw);
+  }
+
+  .orbit {
+    max-width: 18rem;
+  }
+}

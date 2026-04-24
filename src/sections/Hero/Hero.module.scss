@@ -1,0 +1,117 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  color: #ffffff;
+  background: var(--color-primary);
+}
+
+.hero::before {
+  position: absolute;
+  top: 12rem;
+  left: max(-18.3125rem, calc((100vw - 1920px) / 2 - 18.3125rem));
+  width: 165.7375rem;
+  height: 34.1875rem;
+  background: url("/figma/hero-background.png") center / contain no-repeat;
+  content: "";
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 42.8125rem;
+  align-items: center;
+  gap: 3.75rem;
+  padding-block: 6.25rem;
+}
+
+.content {
+  max-width: 43.1875rem;
+}
+
+.content h1 {
+  margin: 0;
+  font-size: clamp(3.375rem, 4.2vw, 4rem);
+  font-weight: 700;
+  line-height: 1.172;
+  letter-spacing: -0.02em;
+}
+
+.lead {
+  max-width: 41.375rem;
+  margin: 1.5rem 0 3.75rem;
+  color: #ffffff;
+  font-size: 1.125rem;
+  line-height: 1.6667;
+  letter-spacing: -0.02em;
+}
+
+.button {
+  --button-px: 1.25rem;
+  --button-py: 1.25rem;
+  --button-icon-size: 0.625rem;
+}
+
+.visual {
+  width: 42.8125rem;
+  height: 28.524375rem;
+  background: var(--color-primary-100);
+}
+
+@media (max-width: 1180px) {
+  .inner {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 6.25rem;
+    padding-block: 8.75rem 6.25rem;
+  }
+
+  .content {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .visual {
+    width: min(100%, 34.4375rem);
+    height: min(22.9375rem, 52vw);
+  }
+
+  .content h1 {
+    max-width: 44.5rem;
+    font-size: 3.375rem;
+  }
+
+  .lead {
+    max-width: 100%;
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .inner {
+    gap: 6.25rem;
+    padding-block: 5rem;
+  }
+
+  .content h1 {
+    font-size: 2.25rem;
+    line-height: 1.12;
+  }
+
+  .lead {
+    margin-bottom: 0;
+  }
+
+  .button {
+    --button-font-family: var(--font-sans);
+    --button-font-weight: 400;
+    --button-px: 2.5rem;
+  }
+
+  .visual {
+    width: min(100%, 17.875rem);
+    height: min(11.9375rem, 66vw);
+  }
+}

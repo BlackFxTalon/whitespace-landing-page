@@ -1,0 +1,10 @@
+@mixin focus-ring {
+  outline: 3px solid var(--color-warning);
+  outline-offset: 4px;
+}
+
+@mixin fluid-heading($min, $max) {
+  font-size: clamp(#{$min}, 5vw, #{$max});
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+}

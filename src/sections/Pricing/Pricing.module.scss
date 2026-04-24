@@ -1,0 +1,153 @@
+.section {
+  padding-block: 8.75rem;
+  background: var(--color-surface);
+}
+
+.heading {
+  display: grid;
+  justify-items: center;
+  gap: 1.5rem;
+  margin-bottom: 3.75rem;
+  text-align: center;
+}
+
+.titleWrap {
+  position: relative;
+}
+
+.heading h2 {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-size: clamp(3rem, 5vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.brush {
+  position: absolute;
+  right: 0.625rem;
+  bottom: 0.55rem;
+  z-index: 0;
+  width: 18.5rem;
+  pointer-events: none;
+}
+
+.heading p {
+  max-width: 61.1875rem;
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.6667;
+  letter-spacing: -0.02em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: 2rem;
+}
+
+.card {
+  display: grid;
+  gap: 1.5625rem;
+  min-height: 39.75rem;
+  padding: 2.5rem 2.75rem;
+  border: 1px solid var(--color-warning);
+  border-radius: 0.625rem;
+  background: #ffffff;
+  color: var(--color-ink);
+
+  h3,
+  p {
+    margin: 0;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  ul {
+    display: grid;
+    gap: 1.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: grid;
+    grid-template-columns: 1.125rem 1fr;
+    align-items: start;
+    gap: 1.1875rem;
+    font-size: 1rem;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+
+    img {
+      width: 1.125rem;
+      height: 1.125rem;
+      margin-top: 0.125rem;
+      flex-shrink: 0;
+    }
+  }
+}
+
+.price {
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.summary {
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.2778;
+  letter-spacing: -0.02em;
+}
+
+.button {
+  width: fit-content;
+  --button-px: 2.5rem;
+  --button-py: 1rem;
+  --button-font-size: 1rem;
+  --button-line-height: 1.25;
+}
+
+.featured {
+  min-height: 47.5625rem;
+  padding-block: 5rem;
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: #ffffff;
+  box-shadow: 0 0.25rem 3.125rem rgba(0, 0, 0, 0.08);
+
+  .price {
+    color: var(--color-warning);
+  }
+}
+
+@media (max-width: 1180px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card,
+  .featured {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding-block: 6.25rem;
+  }
+
+  .brush {
+    width: 12rem;
+  }
+}
